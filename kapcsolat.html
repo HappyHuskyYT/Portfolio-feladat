@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saját Portfólió a féléves munkámról">
+    <meta name="keywords" content="portfólió, bemutatkozás, rólam, munka, iskola, oldal, feladat, webfejlesztés">
+    <title>Kapcsolat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="oldal-keret">
+        <header class="kicsi-fejlec">
+            <h1>Kapcsolat</h1>
+            <nav>
+                <a href="index.html" class="vissza-gomb">⬅ Vissza a főoldalra</a>
+            </nav>
+        </header>
+        <main>
+            <section class="urlap-kontener">
+                <h2>Írj nekem üzenetet!</h2>
+                <p style="text-align: center;">Kérdésed van vagy csak véleményeznéd az oldalt?</p>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Adataid</legend>
+                        <div class="urlap-sor">
+                            <label for="nev">Név:</label>
+                            <input type="text" id="nev" name="nev" placeholder="A neved..." required>
+                        </div>
+                        <div class="urlap-sor">
+                            <label for="email">E-mail:</label>
+                            <input type="email" id="email" name="email" placeholder="Az e-mail címed..." required>
+                        </div>
+                        <div class="urlap-sor">
+                            <label for="kor">Kor:</label>
+                            <select id="kor" name="kor">
+                                <option value="fiatal">18 év alatti</option>
+                                <option value="felnott" selected>18-25 év</option>
+                                <option value="idos">25 év feletti</option>
+                            </select>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Értékelés</legend>
+                        <div class="radio-sor">
+                            <label>Nagyon tetszik <input type="radio" name="ertekeles" value="5" checked></label>
+                        </div>
+                        <div class="radio-sor">
+                            <label>Tetszik <input type="radio" name="ertekeles" value="4"></label>
+                        </div>
+                        <div class="radio-sor">
+                            <label>Nem tetszik <input type="radio" name="ertekeles" value="2"></label>
+                        </div>
+                        <div class="radio-sor">
+                            <label>Nagyon nem tetszik <input type="radio" name="ertekeles" value="1"></label>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Megjegyzés</legend>
+                        <textarea name="uzenet" rows="5" placeholder="Ide írhatod a véleményed..."></textarea>
+                    </fieldset>
+                    <div class="gomb-tarolo">
+                        <button type="submit" class="kuldes-gomb">Küldés</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Máté - Minden jog fenntartva.</p>
+        </footer>
+    </div>
+</body>
+</html>

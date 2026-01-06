@@ -1,0 +1,489 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #dbe4eb;
+}
+
+.oldal-keret {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    min-height: 100vh;
+}
+
+#fejlec-kep {
+    background-color: #2c3e50;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #3498db;
+}
+
+#fejlec-kep img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 4px solid #ffffff;
+    display: block;
+    margin: 0 auto;
+}
+
+#fejlec-kep h1 {
+    color: #ffffff;
+    margin-top: 15px;
+    text-transform: uppercase;
+    font-size: 1.8em;
+}
+
+.kicsi-fejlec {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#valaszto-menu {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.menuracs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.nav-kartya {
+    display: block;
+    background-color: #f9f9f9;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    padding: 30px;
+    text-decoration: none;
+    color: #2c3e50;
+    transition: 0.3s;
+}
+
+.nav-kartya:hover {
+    background-color: #3498db;
+    color: #ffffff;
+    transform: translateY(-5px);
+}
+
+.ikon-doboz {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: #3498db;
+}
+
+.nav-kartya:hover .ikon-doboz {
+    color: white;
+}
+
+.vissza-gomb {
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.vissza-gomb:hover {
+    background-color: white;
+    color: #2c3e50;
+}
+
+main {
+    padding: 20px;
+}
+
+.tartalom-padlo {
+    padding: 40px;
+    background-color: #f8fafc;
+}
+
+.szoveg-doboz {
+    background-color: white;
+    padding: 10px;
+}
+
+.bevezeto-szoveg {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+.info-blokk {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 15px rgba(44, 62, 80, 0.08);
+    border: 1px solid #e1e8ed;
+}
+
+.info-blokk h2 {
+    color: #2c3e50;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.kep-szoveg-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.kep-szoveg-grid.forditott {
+    grid-template-columns: 1fr 300px;
+}
+
+.kep-tarolo img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid #3498db;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+figcaption {
+    text-align: center;
+    font-style: italic;
+    color: #7f8c8d;
+    margin-top: 10px;
+}
+
+.kozepre-igazitott-kep {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.kozepre-igazitott-kep img {
+    max-width: 80%;
+    border-radius: 5px;
+    border: 2px solid #3498db;
+}
+
+.szoveg-tarolo p {
+    line-height: 1.7;
+    color: #34495e;
+}
+
+#projektek-racs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.projekt-kartya {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    border: 1px solid #e1e8ed;
+}
+
+.projekt-kartya:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(52, 152, 219, 0.2);
+}
+
+.projekt-kep {
+    margin: 0;
+    height: 200px;
+    overflow: hidden;
+    border-bottom: 3px solid #3498db;
+}
+
+.projekt-kep img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.projekt-kartya:hover .projekt-kep img {
+    transform: scale(1.05);
+}
+
+.projekt-info {
+    padding: 25px;
+    text-align: left;
+}
+
+.projekt-info h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.datum {
+    color: #3498db;
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+.leiras {
+    color: #555;
+    font-size: 0.95em;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.jatekok-racs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.jatek-kartya {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.jatek-kartya:hover {
+    transform: scale(1.03);
+    border-color: #3498db;
+}
+
+.jatek-kartya img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.jatek-kartya h3 {
+    color: #2c3e50;
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.jatek-kartya p {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.youtube-gomb {
+    display: inline-block;
+    background-color: #e74c3c;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    transition: 0.3s;
+}
+
+.youtube-gomb:hover {
+    background-color: #c0392b;
+}
+
+.honorable-mention {
+    background-color: #fffbf0; 
+    border: 2px solid #f1c40f; 
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(241, 196, 15, 0.2);
+}
+
+.honorable-mention h3 {
+    color: #d35400;
+    margin-top: 0;
+}
+
+.letoltes-gomb {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px 0;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+.letoltes-gomb:hover {
+    background-color: #3498db;
+}
+
+.csikos-lista {
+    list-style: none;
+    padding: 0;
+}
+
+.csikos-lista li {
+    padding: 12px 15px;
+    border-left: 4px solid #3498db;
+    margin-bottom: 5px;
+    background-color: #ffffff;
+}
+
+.csikos-lista li:nth-child(odd) {
+    background-color: #ecf0f1;
+}
+
+.urlap-kontener {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+fieldset {
+    border: 2px solid #2c3e50;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+legend {
+    background-color: #3498db;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid #2c3e50;
+    margin: 0 auto;
+}
+
+.urlap-sor {
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+.urlap-sor label {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-right: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 250px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+.radio-sor {
+    text-align: center;
+    margin: 5px 0;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.radio-sor input {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+textarea {
+    width: 95%;
+    resize: vertical;
+}
+
+.gomb-tarolo {
+    text-align: center;
+}
+
+.kuldes-gomb {
+    background-color: #2c3e50;
+    color: white;
+    font-size: 1.1em;
+    padding: 10px 40px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.kuldes-gomb:hover {
+    background-color: #3498db;
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: #cccccc;
+    margin-top: auto;
+}
+
+.kozossegi-media {
+    margin-bottom: 20px;
+}
+
+.kozossegi-media a {
+    display: inline-block;
+    color: #cccccc;
+    font-size: 24px;
+    margin: 0 15px;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.kozossegi-media a:hover {
+    transform: scale(1.2);
+}
+
+.kozossegi-media a:hover .fa-instagram {
+    color: #e1306c;
+}
+
+.kozossegi-media a:hover .fa-tiktok {
+    color: #ffffff;
+    text-shadow: 2px 2px 0px #ff0050, -2px -2px 0px #00f2ea;
+}
+
+.kozossegi-media a:hover .fa-github {
+    color: #ffffff;
+}
+
+.okami-kep {
+    max-width: 100%;
+    height: auto;          
+    border-radius: 10px;   
+    margin: 20px 0;
+    
+    border: 3px solid #d35400; 
+    box-shadow: 0 5px 15px rgba(211, 84, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+    .kep-szoveg-grid, .kep-szoveg-grid.forditott {
+        grid-template-columns: 1fr;
+    }
+}
